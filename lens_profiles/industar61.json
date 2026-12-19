@@ -1,0 +1,69 @@
+{
+    "schema": 1,
+    "id": "industar61",
+    "name": "Industar-61 L/Z 50mm f/2.8",
+    "manufacturer": "Sovyet üretimi",
+    "category": "SOVIET",
+    "version": 5,
+    "technical": {
+        "focalMm": 50,
+        "maxAperture": 2.8
+    },
+    "description": "Tessar: f/2.8 sinirli/telaşlı bokeh, ayrıntılı arka planlarda huzursuz; 5-6 yaprakla kısılınca çokgen/yıldız vurgular. Kenar çizgileri belirgin, yumuşak netlik geniş açıklıkta.",
+    "parameters": {
+        "centerSharpness": 0.9,
+        "edgeSharpness": 0.65,
+        "microcontrast": 1.0,
+        "vignette": 0.597,
+        "distortion": 0.0162,
+        "lateralCA": 0.009,
+        "longitudinalCA": 0.05,
+        "coma": 0.18,
+        "sphericalAberration": 0.12,
+        "glow": 0.08,
+        "bloom": 0.08,
+        "flare": 0.12,
+        "veilingFlare": 0.05,
+        "bokeh": 0.45,
+        "bokehShape": "ROUND",
+        "swirl": 0.0,
+        "fieldCurvature": 0.15,
+        "cornerSoftness": 0.3,
+        "transmissionWarmth": 0.04,
+        "contrast": 0.97,
+        "vignetteK": [
+            -1.0336,
+            0.5988,
+            -0.1623
+        ],
+        "bokehEdge": 0.35,
+        "bladeCount": 6,
+        "design": "Tessar 4/3",
+        "catEye": 0.3
+    },
+    "confidence": {
+        "technical": "documented",
+        "geometry": "estimated",
+        "sharpness": "estimated",
+        "aberrations": "estimated",
+        "bokeh": "estimated",
+        "light": "estimated",
+        "distortion": "reference",
+        "lateralCA": "reference",
+        "vignette": "reference",
+        "design": "documented",
+        "blades": "documented"
+    },
+    "source": "Orijinal dijital emülasyon. Sayısal değerler gözle ayarlanmış tahmini değerlerdir; laboratuvar ölçümü değildir ve üretici ön ayarı değildir. distorsiyon, yanal renk sapması, vinyet (f/2.8 açıklığında köşe aydınlığı %40) değerleri Lensfun topluluk kalibrasyon veritabanındaki \"Industar-61 L/Z MC 50mm f/2.8\" kaydından gelir (CC BY-SA 3.0; kalibrasyonda varsayılan normalizasyon: dağılma yarı kısa kenar, vinyet köşe=1). Bokeh, keskinlik, parlama ve diğer karakter değerleri hâlâ gözle ayarlıdır. Lensfun kaydı çok kaplamalı (MC) sürüm. v0.5.2: optik tasarım (eleman/grup) ve bıçak sayısı yayımlanmış özelliklerden doğrulandı (lens-db, üretici/satıcı sayfaları, kullanıcı incelemeleri). Bokeh karakteri (kenar/çekirdek, girdap, koma, küresel sapma) hâlâ tasarım türü davranışına göre tahmindir, ölçüm değildir. v0.5.8: bokeh karakteri (girdap, kedi gözü, kenar halkası) lens başına yayımlanmış incelemelere (Pentax Forums, Phillip Reeve, lens-db, Iron Glass, kullanıcı karşılaştırmaları) göre ayarlandı; sayısal değerler bu niteliksel bulguların ölçeklenmiş karşılığıdır, ölçüm değildir.",
+    "lensfun": {
+        "model": "Industar-61 L/Z MC 50mm f/2.8",
+        "license": "CC BY-SA 3.0",
+        "project": "Lensfun",
+        "used": [
+            "distorsiyon",
+            "yanal renk sapması",
+            "vinyet (f/2.8 açıklığında köşe aydınlığı %40)"
+        ],
+        "note": "Lensfun kaydı çok kaplamalı (MC) sürüm."
+    }
+}

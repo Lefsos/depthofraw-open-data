@@ -1,0 +1,69 @@
+{
+    "schema": 1,
+    "id": "canonfd50",
+    "name": "Canon FD 50mm f/1.4 S.S.C.",
+    "manufacturer": "Canon",
+    "category": "JAPANESE",
+    "version": 5,
+    "technical": {
+        "focalMm": 50,
+        "maxAperture": 1.4
+    },
+    "description": "FD 50/1.4 SSC: kimi incelemelerde kremamsı, kimilerinde soğan halkalı/yoğun; 8 yaprak.",
+    "parameters": {
+        "centerSharpness": 0.87,
+        "edgeSharpness": 0.6,
+        "microcontrast": 1.05,
+        "vignette": 0.829,
+        "distortion": 0.0084,
+        "lateralCA": 0.007,
+        "longitudinalCA": 0.05,
+        "coma": 0.18,
+        "sphericalAberration": 0.3,
+        "glow": 0.18,
+        "bloom": 0.15,
+        "flare": 0.15,
+        "veilingFlare": 0.05,
+        "bokeh": 0.7,
+        "bokehShape": "ROUND",
+        "swirl": 0.1,
+        "fieldCurvature": 0.2,
+        "cornerSoftness": 0.38,
+        "transmissionWarmth": 0.04,
+        "contrast": 1.0,
+        "vignetteK": [
+            -1.6342,
+            1.3519,
+            -0.5462
+        ],
+        "bokehEdge": 0.5,
+        "bladeCount": 8,
+        "design": "Gauss 7/6",
+        "catEye": 0.35
+    },
+    "confidence": {
+        "technical": "documented",
+        "geometry": "estimated",
+        "sharpness": "estimated",
+        "aberrations": "estimated",
+        "bokeh": "estimated",
+        "light": "estimated",
+        "distortion": "reference",
+        "lateralCA": "reference",
+        "vignette": "reference",
+        "design": "documented",
+        "blades": "documented"
+    },
+    "source": "Orijinal dijital emülasyon. Sayısal değerler gözle ayarlanmış tahmini değerlerdir; laboratuvar ölçümü değildir ve üretici ön ayarı değildir. distorsiyon, yanal renk sapması, vinyet (f/1.4 açıklığında köşe aydınlığı %17) değerleri Lensfun topluluk kalibrasyon veritabanındaki \"Canon FD 50mm f/1.4 S.S.C.\" kaydından gelir (CC BY-SA 3.0; kalibrasyonda varsayılan normalizasyon: dağılma yarı kısa kenar, vinyet köşe=1). Bokeh, keskinlik, parlama ve diğer karakter değerleri hâlâ gözle ayarlıdır. v0.5.2: optik tasarım (eleman/grup) ve bıçak sayısı yayımlanmış özelliklerden doğrulandı (lens-db, üretici/satıcı sayfaları, kullanıcı incelemeleri). Bokeh karakteri (kenar/çekirdek, girdap, koma, küresel sapma) hâlâ tasarım türü davranışına göre tahmindir, ölçüm değildir. v0.5.8: bokeh karakteri (girdap, kedi gözü, kenar halkası) lens başına yayımlanmış incelemelere (Pentax Forums, Phillip Reeve, lens-db, Iron Glass, kullanıcı karşılaştırmaları) göre ayarlandı; sayısal değerler bu niteliksel bulguların ölçeklenmiş karşılığıdır, ölçüm değildir.",
+    "lensfun": {
+        "model": "Canon FD 50mm f/1.4 S.S.C.",
+        "license": "CC BY-SA 3.0",
+        "project": "Lensfun",
+        "used": [
+            "distorsiyon",
+            "yanal renk sapması",
+            "vinyet (f/1.4 açıklığında köşe aydınlığı %17)"
+        ],
+        "note": ""
+    }
+}

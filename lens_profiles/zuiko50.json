@@ -1,0 +1,69 @@
+{
+    "schema": 1,
+    "id": "zuiko50",
+    "name": "Olympus Zuiko 50mm f/1.8",
+    "manufacturer": "Olympus",
+    "category": "JAPANESE",
+    "version": 5,
+    "technical": {
+        "focalMm": 50,
+        "maxAperture": 1.8
+    },
+    "description": "Zuiko 50/1.8: uzak mesafede sert, belirgin kenar çizgili ve parlak kenarlı (outlining/saçak) bokeh; yakın mesafede pürüzsüz. Geniş açıklıkta küresel sapma ışıması.",
+    "parameters": {
+        "centerSharpness": 0.86,
+        "edgeSharpness": 0.6,
+        "microcontrast": 1.04,
+        "vignette": 0.426,
+        "distortion": 0.0026,
+        "lateralCA": 0.002,
+        "longitudinalCA": 0.05,
+        "coma": 0.12,
+        "sphericalAberration": 0.18,
+        "glow": 0.08,
+        "bloom": 0.1,
+        "flare": 0.1,
+        "veilingFlare": 0.05,
+        "bokeh": 0.5,
+        "bokehShape": "ROUND",
+        "swirl": 0.0,
+        "fieldCurvature": 0.15,
+        "cornerSoftness": 0.3,
+        "transmissionWarmth": -0.01,
+        "contrast": 1.0,
+        "vignetteK": [
+            -0.8671,
+            0.7934,
+            -0.3523
+        ],
+        "bokehEdge": 0.75,
+        "bladeCount": 6,
+        "design": "Çift Gauss 6/5",
+        "catEye": 0.35
+    },
+    "confidence": {
+        "technical": "documented",
+        "geometry": "estimated",
+        "sharpness": "estimated",
+        "aberrations": "estimated",
+        "bokeh": "estimated",
+        "light": "estimated",
+        "distortion": "reference",
+        "lateralCA": "reference",
+        "vignette": "reference",
+        "design": "documented",
+        "blades": "documented"
+    },
+    "source": "Orijinal dijital emülasyon. Sayısal değerler gözle ayarlanmış tahmini değerlerdir; laboratuvar ölçümü değildir ve üretici ön ayarı değildir. distorsiyon, yanal renk sapması, vinyet (f/1.8 açıklığında köşe aydınlığı %57) değerleri Lensfun topluluk kalibrasyon veritabanındaki \"Zuiko Auto-S 50mm f/1.8\" kaydından gelir (CC BY-SA 3.0; kalibrasyonda varsayılan normalizasyon: dağılma yarı kısa kenar, vinyet köşe=1). Bokeh, keskinlik, parlama ve diğer karakter değerleri hâlâ gözle ayarlıdır. v0.5.2: optik tasarım (eleman/grup) ve bıçak sayısı yayımlanmış özelliklerden doğrulandı (lens-db, üretici/satıcı sayfaları, kullanıcı incelemeleri). Not: Bazı sürümler 6/4'tür. Bokeh karakteri (kenar/çekirdek, girdap, koma, küresel sapma) hâlâ tasarım türü davranışına göre tahmindir, ölçüm değildir. v0.5.8: bokeh karakteri (girdap, kedi gözü, kenar halkası) lens başına yayımlanmış incelemelere (Pentax Forums, Phillip Reeve, lens-db, Iron Glass, kullanıcı karşılaştırmaları) göre ayarlandı; sayısal değerler bu niteliksel bulguların ölçeklenmiş karşılığıdır, ölçüm değildir.",
+    "lensfun": {
+        "model": "Zuiko Auto-S 50mm f/1.8",
+        "license": "CC BY-SA 3.0",
+        "project": "Lensfun",
+        "used": [
+            "distorsiyon",
+            "yanal renk sapması",
+            "vinyet (f/1.8 açıklığında köşe aydınlığı %57)"
+        ],
+        "note": ""
+    }
+}

@@ -1,0 +1,69 @@
+{
+    "schema": 1,
+    "id": "nikkor50ai",
+    "name": "Nikon Nikkor 50mm f/1.4 AI",
+    "manufacturer": "Nikon",
+    "category": "JAPANESE",
+    "version": 5,
+    "technical": {
+        "focalMm": 50,
+        "maxAperture": 1.4
+    },
+    "description": "Nikkor 50/1.4: f/1.4'te küresel sapma nedeniyle rüya gibi yumuşak, belirgin kenar halkası ve hafif girdap; f/2-2.8'de dingin. 7 yaprak: kısılınca 14 uçlu yıldız.",
+    "parameters": {
+        "centerSharpness": 0.88,
+        "edgeSharpness": 0.62,
+        "microcontrast": 1.08,
+        "vignette": 0.819,
+        "distortion": 0.0105,
+        "lateralCA": 0.011,
+        "longitudinalCA": 0.05,
+        "coma": 0.15,
+        "sphericalAberration": 0.22,
+        "glow": 0.12,
+        "bloom": 0.12,
+        "flare": 0.1,
+        "veilingFlare": 0.05,
+        "bokeh": 0.65,
+        "bokehShape": "ROUND",
+        "swirl": 0.3,
+        "fieldCurvature": 0.18,
+        "cornerSoftness": 0.35,
+        "transmissionWarmth": 0.0,
+        "contrast": 1.0,
+        "vignetteK": [
+            -1.749,
+            1.6264,
+            -0.6967
+        ],
+        "bokehEdge": 0.45,
+        "bladeCount": 7,
+        "design": "Gauss 7/6",
+        "catEye": 0.4
+    },
+    "confidence": {
+        "technical": "documented",
+        "geometry": "estimated",
+        "sharpness": "estimated",
+        "aberrations": "estimated",
+        "bokeh": "estimated",
+        "light": "estimated",
+        "distortion": "reference",
+        "lateralCA": "reference",
+        "vignette": "reference",
+        "design": "documented",
+        "blades": "documented"
+    },
+    "source": "Orijinal dijital emülasyon. Sayısal değerler gözle ayarlanmış tahmini değerlerdir; laboratuvar ölçümü değildir ve üretici ön ayarı değildir. distorsiyon, yanal renk sapması, vinyet (f/1.4 açıklığında köşe aydınlığı %18) değerleri Lensfun topluluk kalibrasyon veritabanındaki \"Nikon AI-S Nikkor 50mm f/1.4\" kaydından gelir (CC BY-SA 3.0; kalibrasyonda varsayılan normalizasyon: dağılma yarı kısa kenar, vinyet köşe=1). Bokeh, keskinlik, parlama ve diğer karakter değerleri hâlâ gözle ayarlıdır. v0.5.2: optik tasarım (eleman/grup) ve bıçak sayısı yayımlanmış özelliklerden doğrulandı (lens-db, üretici/satıcı sayfaları, kullanıcı incelemeleri). Bokeh karakteri (kenar/çekirdek, girdap, koma, küresel sapma) hâlâ tasarım türü davranışına göre tahmindir, ölçüm değildir. v0.5.8: bokeh karakteri (girdap, kedi gözü, kenar halkası) lens başına yayımlanmış incelemelere (Pentax Forums, Phillip Reeve, lens-db, Iron Glass, kullanıcı karşılaştırmaları) göre ayarlandı; sayısal değerler bu niteliksel bulguların ölçeklenmiş karşılığıdır, ölçüm değildir.",
+    "lensfun": {
+        "model": "Nikon AI-S Nikkor 50mm f/1.4",
+        "license": "CC BY-SA 3.0",
+        "project": "Lensfun",
+        "used": [
+            "distorsiyon",
+            "yanal renk sapması",
+            "vinyet (f/1.4 açıklığında köşe aydınlığı %18)"
+        ],
+        "note": ""
+    }
+}

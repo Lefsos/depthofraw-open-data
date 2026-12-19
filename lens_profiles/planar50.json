@@ -1,0 +1,62 @@
+{
+    "schema": 1,
+    "id": "planar50",
+    "name": "Carl Zeiss Planar 50mm f/1.4",
+    "manufacturer": "Carl Zeiss",
+    "category": "ZEISS",
+    "version": 5,
+    "technical": {
+        "focalMm": 50,
+        "maxAperture": 1.4
+    },
+    "description": "Planar 50/1.4: pürüzsüz, kremamsı yuvarlak bokeh, hafif kedi gözü; girdap çok az.",
+    "parameters": {
+        "centerSharpness": 0.9,
+        "edgeSharpness": 0.65,
+        "microcontrast": 1.12,
+        "vignette": 0.35,
+        "distortion": 0.0097,
+        "lateralCA": 0.017,
+        "longitudinalCA": 0.05,
+        "coma": 0.12,
+        "sphericalAberration": 0.25,
+        "glow": 0.12,
+        "bloom": 0.14,
+        "flare": 0.15,
+        "veilingFlare": 0.05,
+        "bokeh": 0.8,
+        "bokehShape": "ROUND",
+        "swirl": 0.1,
+        "fieldCurvature": 0.2,
+        "cornerSoftness": 0.35,
+        "transmissionWarmth": 0.0,
+        "contrast": 1.04,
+        "bokehEdge": 0.1,
+        "bladeCount": 6,
+        "design": "Planar 7/6 (Contax/Yashica)",
+        "catEye": 0.3
+    },
+    "confidence": {
+        "technical": "documented",
+        "geometry": "estimated",
+        "sharpness": "estimated",
+        "aberrations": "estimated",
+        "bokeh": "estimated",
+        "light": "estimated",
+        "distortion": "reference",
+        "lateralCA": "reference",
+        "design": "documented",
+        "blades": "documented"
+    },
+    "source": "Orijinal dijital emülasyon. Sayısal değerler gözle ayarlanmış tahmini değerlerdir; laboratuvar ölçümü değildir ve üretici ön ayarı değildir. distorsiyon, yanal renk sapması değerleri Lensfun topluluk kalibrasyon veritabanındaki \"Carl Zeiss Planar T* 1.4/50 ZF.2\" kaydından gelir (CC BY-SA 3.0; kalibrasyonda varsayılan normalizasyon: dağılma yarı kısa kenar, vinyet köşe=1). Bokeh, keskinlik, parlama ve diğer karakter değerleri hâlâ gözle ayarlıdır. Lensfun kaydı modern ZF.2 Planar 50mm f/1.4; eski Contax/Zeiss Planar ile aynı olmayabilir. v0.5.2: optik tasarım (eleman/grup) ve bıçak sayısı yayımlanmış özelliklerden doğrulandı (lens-db, üretici/satıcı sayfaları, kullanıcı incelemeleri). Not: Contax/Yashica sürümü 6 bıçak; sonraki ZF/ZS sürümü 9 bıçaktır. Bokeh karakteri (kenar/çekirdek, girdap, koma, küresel sapma) hâlâ tasarım türü davranışına göre tahmindir, ölçüm değildir. v0.5.8: bokeh karakteri (girdap, kedi gözü, kenar halkası) lens başına yayımlanmış incelemelere (Pentax Forums, Phillip Reeve, lens-db, Iron Glass, kullanıcı karşılaştırmaları) göre ayarlandı; sayısal değerler bu niteliksel bulguların ölçeklenmiş karşılığıdır, ölçüm değildir.",
+    "lensfun": {
+        "model": "Carl Zeiss Planar T* 1.4/50 ZF.2",
+        "license": "CC BY-SA 3.0",
+        "project": "Lensfun",
+        "used": [
+            "distorsiyon",
+            "yanal renk sapması"
+        ],
+        "note": "Lensfun kaydı modern ZF.2 Planar 50mm f/1.4; eski Contax/Zeiss Planar ile aynı olmayabilir."
+    }
+}

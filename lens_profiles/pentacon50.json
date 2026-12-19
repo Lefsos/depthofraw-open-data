@@ -1,0 +1,62 @@
+{
+    "schema": 1,
+    "id": "pentacon50",
+    "name": "Pentacon 50mm f/1.8",
+    "manufacturer": "Pentacon",
+    "category": "ZEISS",
+    "version": 5,
+    "technical": {
+        "focalMm": 50,
+        "maxAperture": 1.8
+    },
+    "description": "Pentacon 50/1.8: f/1.8-2.8'de Pancolar'dan daha dramatik arka plan ve girdap.",
+    "parameters": {
+        "centerSharpness": 0.85,
+        "edgeSharpness": 0.6,
+        "microcontrast": 1.0,
+        "vignette": 0.32,
+        "distortion": 0.0136,
+        "lateralCA": 0.011,
+        "longitudinalCA": 0.05,
+        "coma": 0.15,
+        "sphericalAberration": 0.2,
+        "glow": 0.12,
+        "bloom": 0.14,
+        "flare": 0.18,
+        "veilingFlare": 0.05,
+        "bokeh": 0.6,
+        "bokehShape": "ROUND",
+        "swirl": 0.4,
+        "fieldCurvature": 0.2,
+        "cornerSoftness": 0.4,
+        "transmissionWarmth": 0.0,
+        "contrast": 1.0,
+        "bokehEdge": 0.3,
+        "bladeCount": 6,
+        "design": "Çift Gauss 6/4",
+        "catEye": 0.45
+    },
+    "confidence": {
+        "technical": "documented",
+        "geometry": "estimated",
+        "sharpness": "estimated",
+        "aberrations": "estimated",
+        "bokeh": "estimated",
+        "light": "estimated",
+        "distortion": "reference",
+        "lateralCA": "reference",
+        "design": "documented",
+        "blades": "documented"
+    },
+    "source": "Orijinal dijital emülasyon. Sayısal değerler gözle ayarlanmış tahmini değerlerdir; laboratuvar ölçümü değildir ve üretici ön ayarı değildir. distorsiyon, yanal renk sapması değerleri Lensfun topluluk kalibrasyon veritabanındaki \"Pentacon 50mm f/1.8\" kaydından gelir (CC BY-SA 3.0; kalibrasyonda varsayılan normalizasyon: dağılma yarı kısa kenar, vinyet köşe=1). Bokeh, keskinlik, parlama ve diğer karakter değerleri hâlâ gözle ayarlıdır. v0.5.2: optik tasarım (eleman/grup) ve bıçak sayısı yayımlanmış özelliklerden doğrulandı (lens-db, üretici/satıcı sayfaları, kullanıcı incelemeleri). Bokeh karakteri (kenar/çekirdek, girdap, koma, küresel sapma) hâlâ tasarım türü davranışına göre tahmindir, ölçüm değildir. v0.5.8: bokeh karakteri (girdap, kedi gözü, kenar halkası) lens başına yayımlanmış incelemelere (Pentax Forums, Phillip Reeve, lens-db, Iron Glass, kullanıcı karşılaştırmaları) göre ayarlandı; sayısal değerler bu niteliksel bulguların ölçeklenmiş karşılığıdır, ölçüm değildir.",
+    "lensfun": {
+        "model": "Pentacon 50mm f/1.8",
+        "license": "CC BY-SA 3.0",
+        "project": "Lensfun",
+        "used": [
+            "distorsiyon",
+            "yanal renk sapması"
+        ],
+        "note": ""
+    }
+}

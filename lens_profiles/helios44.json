@@ -1,0 +1,69 @@
+{
+    "schema": 1,
+    "id": "helios44",
+    "name": "Helios 44-2 58mm f/2",
+    "manufacturer": "Sovyet üretimi",
+    "category": "SOVIET",
+    "version": 5,
+    "technical": {
+        "focalMm": 58,
+        "maxAperture": 2.0
+    },
+    "description": "Girdap bokeh'in referans lensi. Bulgular: Biotar türevi; alan eğriliği + optik/mekanik vinyetleme odak dışı vurguları kenarlara doğru limon/kedi gözüne uzatır, arka plan özneyi sarar. En çok f/2'de görülür, f/2.8'de belirgin zayıflar, f/4'te neredeyse kaybolur; arka plan ışık/dal gibi yapı içermeli ve mesafe uygun olmalı. 44-2 serideki en güçlü/kaotik girdaplı; sert kenarlı vurgular, kenarda ışık halkası.",
+    "parameters": {
+        "centerSharpness": 0.85,
+        "edgeSharpness": 0.5,
+        "microcontrast": 1.05,
+        "vignette": 0.685,
+        "distortion": -0.0037,
+        "lateralCA": 0.03,
+        "longitudinalCA": 0.05,
+        "coma": 0.3,
+        "sphericalAberration": 0.3,
+        "glow": 0.25,
+        "bloom": 0.2,
+        "flare": 0.25,
+        "veilingFlare": 0.05,
+        "bokeh": 0.9,
+        "bokehShape": "SWIRL",
+        "swirl": 1.0,
+        "fieldCurvature": 0.35,
+        "cornerSoftness": 0.55,
+        "transmissionWarmth": 0.04,
+        "contrast": 1.0,
+        "vignetteK": [
+            -1.4614,
+            1.3711,
+            -0.5946
+        ],
+        "bokehEdge": 0.55,
+        "bladeCount": 8,
+        "design": "Biotar türevi çift Gauss 6/4",
+        "catEye": 0.7
+    },
+    "confidence": {
+        "technical": "documented",
+        "geometry": "estimated",
+        "sharpness": "estimated",
+        "aberrations": "estimated",
+        "bokeh": "estimated",
+        "light": "estimated",
+        "distortion": "reference",
+        "lateralCA": "reference",
+        "vignette": "reference",
+        "design": "documented",
+        "blades": "documented"
+    },
+    "source": "Orijinal dijital emülasyon. Sayısal değerler gözle ayarlanmış tahmini değerlerdir; laboratuvar ölçümü değildir ve üretici ön ayarı değildir. distorsiyon, yanal renk sapması, vinyet (f/2 açıklığında köşe aydınlığı %32) değerleri Lensfun topluluk kalibrasyon veritabanındaki \"Helios-44 58mm 1:2\" kaydından gelir (CC BY-SA 3.0; kalibrasyonda varsayılan normalizasyon: dağılma yarı kısa kenar, vinyet köşe=1). Bokeh, keskinlik, parlama ve diğer karakter değerleri hâlâ gözle ayarlıdır. v0.5.2: optik tasarım (eleman/grup) ve bıçak sayısı yayımlanmış özelliklerden doğrulandı (lens-db, üretici/satıcı sayfaları, kullanıcı incelemeleri). Bokeh karakteri (kenar/çekirdek, girdap, koma, küresel sapma) hâlâ tasarım türü davranışına göre tahmindir, ölçüm değildir. v0.5.8: bokeh karakteri (girdap, kedi gözü, kenar halkası) lens başına yayımlanmış incelemelere (Pentax Forums, Phillip Reeve, lens-db, Iron Glass, kullanıcı karşılaştırmaları) göre ayarlandı; sayısal değerler bu niteliksel bulguların ölçeklenmiş karşılığıdır, ölçüm değildir.",
+    "lensfun": {
+        "model": "Helios-44 58mm 1:2",
+        "license": "CC BY-SA 3.0",
+        "project": "Lensfun",
+        "used": [
+            "distorsiyon",
+            "yanal renk sapması",
+            "vinyet (f/2 açıklığında köşe aydınlığı %32)"
+        ],
+        "note": ""
+    }
+}

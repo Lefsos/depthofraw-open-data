@@ -1,0 +1,62 @@
+{
+    "schema": 1,
+    "id": "biotar58",
+    "name": "Carl Zeiss Jena Biotar 58mm f/2",
+    "manufacturer": "Carl Zeiss Jena",
+    "category": "ZEISS",
+    "version": 5,
+    "technical": {
+        "focalMm": 58,
+        "maxAperture": 2.0
+    },
+    "description": "Helios'un atası: aynı Biotar şeması, girdap benzer hatta daha güçlü ama vurgu kenarları Helios'a göre daha yumuşak. Kenarlara doğru kedi gözü, f/2'de en güçlü.",
+    "parameters": {
+        "centerSharpness": 0.9,
+        "edgeSharpness": 0.55,
+        "microcontrast": 1.1,
+        "vignette": 0.4,
+        "distortion": -0.0017,
+        "lateralCA": 0.0,
+        "longitudinalCA": 0.05,
+        "coma": 0.35,
+        "sphericalAberration": 0.25,
+        "glow": 0.25,
+        "bloom": 0.15,
+        "flare": 0.18,
+        "veilingFlare": 0.05,
+        "bokeh": 0.9,
+        "bokehShape": "SWIRL",
+        "swirl": 0.95,
+        "fieldCurvature": 0.4,
+        "cornerSoftness": 0.5,
+        "transmissionWarmth": 0.0,
+        "contrast": 1.0,
+        "bokehEdge": 0.35,
+        "bladeCount": 10,
+        "design": "Biotar 6/4 (çift Gauss, Merté)",
+        "catEye": 0.7
+    },
+    "confidence": {
+        "technical": "documented",
+        "geometry": "estimated",
+        "sharpness": "estimated",
+        "aberrations": "estimated",
+        "bokeh": "estimated",
+        "light": "estimated",
+        "distortion": "reference",
+        "lateralCA": "reference",
+        "design": "estimated",
+        "blades": "estimated"
+    },
+    "source": "Orijinal dijital emülasyon. Sayısal değerler gözle ayarlanmış tahmini değerlerdir; laboratuvar ölçümü değildir ve üretici ön ayarı değildir. distorsiyon, yanal renk sapması değerleri Lensfun topluluk kalibrasyon veritabanındaki \"Carl Zeiss Jena Biotar 58mm f/2\" kaydından gelir (CC BY-SA 3.0; kalibrasyonda varsayılan normalizasyon: dağılma yarı kısa kenar, vinyet köşe=1). Bokeh, keskinlik, parlama ve diğer karakter değerleri hâlâ gözle ayarlıdır. v0.5.2: optik tasarım (eleman/grup) ve bıçak sayısı yayımlanmış özelliklerden doğrulandı (lens-db, üretici/satıcı sayfaları, kullanıcı incelemeleri). Not: Biotar 58/2'de bıçak sayısı sürüme göre 6–17 arası değişir (ilk sürüm 17, sonrası çoğunlukla 10, bazen 12); 10 tipik sonraki sürüm olarak alındı. Bokeh karakteri (kenar/çekirdek, girdap, koma, küresel sapma) hâlâ tasarım türü davranışına göre tahmindir, ölçüm değildir. v0.5.8: bokeh karakteri (girdap, kedi gözü, kenar halkası) lens başına yayımlanmış incelemelere (Pentax Forums, Phillip Reeve, lens-db, Iron Glass, kullanıcı karşılaştırmaları) göre ayarlandı; sayısal değerler bu niteliksel bulguların ölçeklenmiş karşılığıdır, ölçüm değildir.",
+    "lensfun": {
+        "model": "Carl Zeiss Jena Biotar 58mm f/2",
+        "license": "CC BY-SA 3.0",
+        "project": "Lensfun",
+        "used": [
+            "distorsiyon",
+            "yanal renk sapması"
+        ],
+        "note": ""
+    }
+}

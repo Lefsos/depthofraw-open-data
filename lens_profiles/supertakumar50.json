@@ -1,0 +1,62 @@
+{
+    "schema": 1,
+    "id": "supertakumar50",
+    "name": "Super-Takumar 50mm f/1.4",
+    "manufacturer": "Asahi Pentax",
+    "category": "JAPANESE",
+    "version": 5,
+    "technical": {
+        "focalMm": 50,
+        "maxAperture": 1.4
+    },
+    "description": "Super-Takumar 50/1.4: geniş açıklıkta sabun köpüğü benzeri halkalar ve kenarlarda kedi gözü, hafif girdap; öbekli/yoğun görünebilir, kısınca düzelir.",
+    "parameters": {
+        "centerSharpness": 0.82,
+        "edgeSharpness": 0.55,
+        "microcontrast": 1.0,
+        "vignette": 0.4,
+        "distortion": 0.0111,
+        "lateralCA": 0.033,
+        "longitudinalCA": 0.05,
+        "coma": 0.15,
+        "sphericalAberration": 0.3,
+        "glow": 0.22,
+        "bloom": 0.25,
+        "flare": 0.2,
+        "veilingFlare": 0.05,
+        "bokeh": 0.7,
+        "bokehShape": "ROUND",
+        "swirl": 0.35,
+        "fieldCurvature": 0.2,
+        "cornerSoftness": 0.45,
+        "transmissionWarmth": 0.12,
+        "contrast": 1.0,
+        "bokehEdge": 0.9,
+        "bladeCount": 6,
+        "design": "Gauss 7/6",
+        "catEye": 0.5
+    },
+    "confidence": {
+        "technical": "documented",
+        "geometry": "estimated",
+        "sharpness": "estimated",
+        "aberrations": "estimated",
+        "bokeh": "estimated",
+        "light": "estimated",
+        "distortion": "reference",
+        "lateralCA": "reference",
+        "design": "documented",
+        "blades": "documented"
+    },
+    "source": "Orijinal dijital emülasyon. Sayısal değerler gözle ayarlanmış tahmini değerlerdir; laboratuvar ölçümü değildir ve üretici ön ayarı değildir. distorsiyon, yanal renk sapması değerleri Lensfun topluluk kalibrasyon veritabanındaki \"Super-Takumar 50mm f/1.4\" kaydından gelir (CC BY-SA 3.0; kalibrasyonda varsayılan normalizasyon: dağılma yarı kısa kenar, vinyet köşe=1). Bokeh, keskinlik, parlama ve diğer karakter değerleri hâlâ gözle ayarlıdır. v0.5.2: optik tasarım (eleman/grup) ve bıçak sayısı yayımlanmış özelliklerden doğrulandı (lens-db, üretici/satıcı sayfaları, kullanıcı incelemeleri). Not: Super-Multi-Coated/SMC sürümü 8 bıçaktır; bu profil 6 bıçaklı Super-Takumar. Bokeh karakteri (kenar/çekirdek, girdap, koma, küresel sapma) hâlâ tasarım türü davranışına göre tahmindir, ölçüm değildir. v0.5.8: bokeh karakteri (girdap, kedi gözü, kenar halkası) lens başına yayımlanmış incelemelere (Pentax Forums, Phillip Reeve, lens-db, Iron Glass, kullanıcı karşılaştırmaları) göre ayarlandı; sayısal değerler bu niteliksel bulguların ölçeklenmiş karşılığıdır, ölçüm değildir.",
+    "lensfun": {
+        "model": "Super-Takumar 50mm f/1.4",
+        "license": "CC BY-SA 3.0",
+        "project": "Lensfun",
+        "used": [
+            "distorsiyon",
+            "yanal renk sapması"
+        ],
+        "note": ""
+    }
+}

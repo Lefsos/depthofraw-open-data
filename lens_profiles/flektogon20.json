@@ -1,0 +1,62 @@
+{
+    "schema": 1,
+    "id": "flektogon20",
+    "name": "Carl Zeiss Jena Flektogon 20mm f/4",
+    "manufacturer": "Carl Zeiss Jena",
+    "category": "ZEISS",
+    "version": 5,
+    "technical": {
+        "focalMm": 20,
+        "maxAperture": 4.0
+    },
+    "description": "20mm retrofokus: bokeh küçük, kenarlarda uzamış vurgular; çok yakın çekimde anlamlı.",
+    "parameters": {
+        "centerSharpness": 0.9,
+        "edgeSharpness": 0.58,
+        "microcontrast": 1.08,
+        "vignette": 0.35,
+        "distortion": 0.0107,
+        "lateralCA": 0.012,
+        "longitudinalCA": 0.05,
+        "coma": 0.12,
+        "sphericalAberration": 0.1,
+        "glow": 0.06,
+        "bloom": 0.08,
+        "flare": 0.2,
+        "veilingFlare": 0.05,
+        "bokeh": 0.3,
+        "bokehShape": "ROUND",
+        "swirl": 0.0,
+        "fieldCurvature": 0.2,
+        "cornerSoftness": 0.4,
+        "transmissionWarmth": 0.0,
+        "contrast": 1.0,
+        "bokehEdge": 0.3,
+        "bladeCount": 6,
+        "design": "Retrofokus Flektogon 10/6",
+        "catEye": 0.4
+    },
+    "confidence": {
+        "technical": "documented",
+        "geometry": "estimated",
+        "sharpness": "estimated",
+        "aberrations": "estimated",
+        "bokeh": "estimated",
+        "light": "estimated",
+        "distortion": "reference",
+        "lateralCA": "reference",
+        "design": "documented",
+        "blades": "documented"
+    },
+    "source": "Orijinal dijital emülasyon. Sayısal değerler gözle ayarlanmış tahmini değerlerdir; laboratuvar ölçümü değildir ve üretici ön ayarı değildir. distorsiyon, yanal renk sapması değerleri Lensfun topluluk kalibrasyon veritabanındaki \"Carl Zeiss Jena Flektogon 20mm f/4\" kaydından gelir (CC BY-SA 3.0; kalibrasyonda varsayılan normalizasyon: dağılma yarı kısa kenar, vinyet köşe=1). Bokeh, keskinlik, parlama ve diğer karakter değerleri hâlâ gözle ayarlıdır. v0.5.2: optik tasarım (eleman/grup) ve bıçak sayısı yayımlanmış özelliklerden doğrulandı (lens-db, üretici/satıcı sayfaları, kullanıcı incelemeleri). Bokeh karakteri (kenar/çekirdek, girdap, koma, küresel sapma) hâlâ tasarım türü davranışına göre tahmindir, ölçüm değildir. v0.5.8: bokeh karakteri (girdap, kedi gözü, kenar halkası) lens başına yayımlanmış incelemelere (Pentax Forums, Phillip Reeve, lens-db, Iron Glass, kullanıcı karşılaştırmaları) göre ayarlandı; sayısal değerler bu niteliksel bulguların ölçeklenmiş karşılığıdır, ölçüm değildir.",
+    "lensfun": {
+        "model": "Carl Zeiss Jena Flektogon 20mm f/4",
+        "license": "CC BY-SA 3.0",
+        "project": "Lensfun",
+        "used": [
+            "distorsiyon",
+            "yanal renk sapması"
+        ],
+        "note": ""
+    }
+}

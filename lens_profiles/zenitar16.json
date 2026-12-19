@@ -1,0 +1,60 @@
+{
+    "schema": 1,
+    "id": "zenitar16",
+    "name": "Zenitar 16mm f/2.8 Fisheye",
+    "manufacturer": "Sovyet üretimi",
+    "category": "SOVIET",
+    "version": 5,
+    "technical": {
+        "focalMm": 16,
+        "maxAperture": 2.8
+    },
+    "description": "Balık gözü: odak dışı vurgular merkeze doğru bakan, kenarlarda geometrik olarak sıkışmış; bokeh çok sınırlı.",
+    "parameters": {
+        "centerSharpness": 0.8,
+        "edgeSharpness": 0.45,
+        "microcontrast": 1.0,
+        "vignette": 0.5,
+        "distortion": 0.12,
+        "lateralCA": 0.084,
+        "longitudinalCA": 0.05,
+        "coma": 0.3,
+        "sphericalAberration": 0.1,
+        "glow": 0.06,
+        "bloom": 0.1,
+        "flare": 0.35,
+        "veilingFlare": 0.1,
+        "bokeh": 0.28,
+        "bokehShape": "ROUND",
+        "swirl": 0.0,
+        "fieldCurvature": 0.3,
+        "cornerSoftness": 0.6,
+        "transmissionWarmth": 0.02,
+        "contrast": 1.0,
+        "bokehEdge": 0.2,
+        "bladeCount": 6,
+        "design": "Balık gözü 11/7",
+        "catEye": 0.45
+    },
+    "confidence": {
+        "technical": "documented",
+        "geometry": "estimated",
+        "sharpness": "estimated",
+        "aberrations": "estimated",
+        "bokeh": "estimated",
+        "light": "estimated",
+        "lateralCA": "reference",
+        "design": "documented",
+        "blades": "documented"
+    },
+    "source": "Orijinal dijital emülasyon. Sayısal değerler gözle ayarlanmış tahmini değerlerdir; laboratuvar ölçümü değildir ve üretici ön ayarı değildir. yanal renk sapması değerleri Lensfun topluluk kalibrasyon veritabanındaki \"Zenitar MC 16mm f/2.8\" kaydından gelir (CC BY-SA 3.0; kalibrasyonda varsayılan normalizasyon: dağılma yarı kısa kenar, vinyet köşe=1). Bokeh, keskinlik, parlama ve diğer karakter değerleri hâlâ gözle ayarlıdır. Yalnızca yanal renk sapması alındı: balıkgözü izdüşümü için Lensfun kaydı ayrı bir model kullanıyor, bu uygulamadaki basit distorsiyon modeline çevrilemedi; distorsiyon ve vinyet gözle ayarlı kaldı. v0.5.2: optik tasarım (eleman/grup) ve bıçak sayısı yayımlanmış özelliklerden doğrulandı (lens-db, üretici/satıcı sayfaları, kullanıcı incelemeleri). Not: Bazı kaynaklar 10/7 yazıyor. Bokeh karakteri (kenar/çekirdek, girdap, koma, küresel sapma) hâlâ tasarım türü davranışına göre tahmindir, ölçüm değildir. v0.5.8: bokeh karakteri (girdap, kedi gözü, kenar halkası) lens başına yayımlanmış incelemelere (Pentax Forums, Phillip Reeve, lens-db, Iron Glass, kullanıcı karşılaştırmaları) göre ayarlandı; sayısal değerler bu niteliksel bulguların ölçeklenmiş karşılığıdır, ölçüm değildir.",
+    "lensfun": {
+        "model": "Zenitar MC 16mm f/2.8",
+        "license": "CC BY-SA 3.0",
+        "project": "Lensfun",
+        "used": [
+            "yanal renk sapması"
+        ],
+        "note": "Yalnızca yanal renk sapması alındı: balıkgözü izdüşümü için Lensfun kaydı ayrı bir model kullanıyor, bu uygulamadaki basit distorsiyon modeline çevrilemedi; distorsiyon ve vinyet gözle ayarlı kaldı."
+    }
+}

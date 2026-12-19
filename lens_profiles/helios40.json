@@ -1,0 +1,69 @@
+{
+    "schema": 1,
+    "id": "helios40",
+    "name": "Helios 40-2 85mm f/1.5",
+    "manufacturer": "Sovyet üretimi",
+    "category": "SOVIET",
+    "version": 5,
+    "technical": {
+        "focalMm": 85,
+        "maxAperture": 1.5
+    },
+    "description": "'Bokeh kralı': geniş açıklıkta merkezde yuvarlak, kenarlarda belirgin kedi gözü; arka plan özneyi saran girdap. Mesafeye ve diyaframa göre girdaptan kremamsı boyalı görünüme kadar değişir; en iyi denge ~f/2. Parlamaya yatkın, uzun netleme turu.",
+    "parameters": {
+        "centerSharpness": 0.78,
+        "edgeSharpness": 0.4,
+        "microcontrast": 1.0,
+        "vignette": 0.689,
+        "distortion": 0.001,
+        "lateralCA": 0.004,
+        "longitudinalCA": 0.15,
+        "coma": 0.45,
+        "sphericalAberration": 0.45,
+        "glow": 0.35,
+        "bloom": 0.3,
+        "flare": 0.3,
+        "veilingFlare": 0.05,
+        "bokeh": 1.0,
+        "bokehShape": "SWIRL",
+        "swirl": 1.0,
+        "fieldCurvature": 0.45,
+        "cornerSoftness": 0.65,
+        "transmissionWarmth": 0.05,
+        "contrast": 1.0,
+        "vignetteK": [
+            -1.3463,
+            1.1093,
+            -0.4522
+        ],
+        "bokehEdge": 0.5,
+        "bladeCount": 10,
+        "design": "Biotar türevi çift Gauss 6/4",
+        "catEye": 0.8
+    },
+    "confidence": {
+        "technical": "documented",
+        "geometry": "estimated",
+        "sharpness": "estimated",
+        "aberrations": "estimated",
+        "bokeh": "estimated",
+        "light": "estimated",
+        "distortion": "reference",
+        "lateralCA": "reference",
+        "vignette": "reference",
+        "design": "documented",
+        "blades": "documented"
+    },
+    "source": "Orijinal dijital emülasyon. Sayısal değerler gözle ayarlanmış tahmini değerlerdir; laboratuvar ölçümü değildir ve üretici ön ayarı değildir. distorsiyon, yanal renk sapması, vinyet (f/1.5 açıklığında köşe aydınlığı %31) değerleri Lensfun topluluk kalibrasyon veritabanındaki \"Helios-40 85mm f/1.5\" kaydından gelir (CC BY-SA 3.0; kalibrasyonda varsayılan normalizasyon: dağılma yarı kısa kenar, vinyet köşe=1). Bokeh, keskinlik, parlama ve diğer karakter değerleri hâlâ gözle ayarlıdır. v0.5.2: optik tasarım (eleman/grup) ve bıçak sayısı yayımlanmış özelliklerden doğrulandı (lens-db, üretici/satıcı sayfaları, kullanıcı incelemeleri). Bokeh karakteri (kenar/çekirdek, girdap, koma, küresel sapma) hâlâ tasarım türü davranışına göre tahmindir, ölçüm değildir. v0.5.8: bokeh karakteri (girdap, kedi gözü, kenar halkası) lens başına yayımlanmış incelemelere (Pentax Forums, Phillip Reeve, lens-db, Iron Glass, kullanıcı karşılaştırmaları) göre ayarlandı; sayısal değerler bu niteliksel bulguların ölçeklenmiş karşılığıdır, ölçüm değildir.",
+    "lensfun": {
+        "model": "Helios-40 85mm f/1.5",
+        "license": "CC BY-SA 3.0",
+        "project": "Lensfun",
+        "used": [
+            "distorsiyon",
+            "yanal renk sapması",
+            "vinyet (f/1.5 açıklığında köşe aydınlığı %31)"
+        ],
+        "note": ""
+    }
+}

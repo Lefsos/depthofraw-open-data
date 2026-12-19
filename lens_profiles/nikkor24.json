@@ -1,0 +1,69 @@
+{
+    "schema": 1,
+    "id": "nikkor24",
+    "name": "Nikon Nikkor 24mm f/2.8 AI",
+    "manufacturer": "Nikon",
+    "category": "JAPANESE",
+    "version": 5,
+    "technical": {
+        "focalMm": 24,
+        "maxAperture": 2.8
+    },
+    "description": "24mm: bokeh küçük; kenarda uzamış vurgular.",
+    "parameters": {
+        "centerSharpness": 0.9,
+        "edgeSharpness": 0.62,
+        "microcontrast": 1.08,
+        "vignette": 0.756,
+        "distortion": 0.0116,
+        "lateralCA": 0.022,
+        "longitudinalCA": 0.05,
+        "coma": 0.12,
+        "sphericalAberration": 0.1,
+        "glow": 0.06,
+        "bloom": 0.08,
+        "flare": 0.1,
+        "veilingFlare": 0.05,
+        "bokeh": 0.35,
+        "bokehShape": "ROUND",
+        "swirl": 0.0,
+        "fieldCurvature": 0.15,
+        "cornerSoftness": 0.3,
+        "transmissionWarmth": 0.0,
+        "contrast": 1.0,
+        "vignetteK": [
+            -1.5922,
+            1.4411,
+            -0.6052
+        ],
+        "bokehEdge": 0.3,
+        "bladeCount": 7,
+        "design": "Retrofokus 9/9",
+        "catEye": 0.4
+    },
+    "confidence": {
+        "technical": "documented",
+        "geometry": "estimated",
+        "sharpness": "estimated",
+        "aberrations": "estimated",
+        "bokeh": "estimated",
+        "light": "estimated",
+        "distortion": "reference",
+        "lateralCA": "reference",
+        "vignette": "reference",
+        "design": "documented",
+        "blades": "documented"
+    },
+    "source": "Orijinal dijital emülasyon. Sayısal değerler gözle ayarlanmış tahmini değerlerdir; laboratuvar ölçümü değildir ve üretici ön ayarı değildir. distorsiyon, yanal renk sapması, vinyet (f/2.8 açıklığında köşe aydınlığı %24) değerleri Lensfun topluluk kalibrasyon veritabanındaki \"Nikon AI-S Nikkor 24mm f/2.8\" kaydından gelir (CC BY-SA 3.0; kalibrasyonda varsayılan normalizasyon: dağılma yarı kısa kenar, vinyet köşe=1). Bokeh, keskinlik, parlama ve diğer karakter değerleri hâlâ gözle ayarlıdır. v0.5.2: optik tasarım (eleman/grup) ve bıçak sayısı yayımlanmış özelliklerden doğrulandı (lens-db, üretici/satıcı sayfaları, kullanıcı incelemeleri). Bokeh karakteri (kenar/çekirdek, girdap, koma, küresel sapma) hâlâ tasarım türü davranışına göre tahmindir, ölçüm değildir. v0.5.8: bokeh karakteri (girdap, kedi gözü, kenar halkası) lens başına yayımlanmış incelemelere (Pentax Forums, Phillip Reeve, lens-db, Iron Glass, kullanıcı karşılaştırmaları) göre ayarlandı; sayısal değerler bu niteliksel bulguların ölçeklenmiş karşılığıdır, ölçüm değildir.",
+    "lensfun": {
+        "model": "Nikon AI-S Nikkor 24mm f/2.8",
+        "license": "CC BY-SA 3.0",
+        "project": "Lensfun",
+        "used": [
+            "distorsiyon",
+            "yanal renk sapması",
+            "vinyet (f/2.8 açıklığında köşe aydınlığı %24)"
+        ],
+        "note": ""
+    }
+}
