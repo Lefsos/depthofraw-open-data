@@ -1,0 +1,298 @@
+{
+  "title": "depthofRAW lens correction values derived from the Lensfun database",
+  "source": "Lensfun lens calibration database, https://lensfun.github.io/",
+  "license": "CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)",
+  "changes": "Selected entries; distortion, lateral chromatic aberration and vignetting converted to the single-value / polynomial form used by depthofRAW (normalised as noted by the app); values are otherwise the Lensfun measurements.",
+  "lenses": [
+    {
+      "appLensId": "arvex58",
+      "lensfunEntry": "Carl Zeiss Jena Biotar 58mm f/2",
+      "used": [
+        "distorsiyon",
+        "yanal renk sapması"
+      ],
+      "note": "",
+      "distortion": -0.0017,
+      "lateralCA": 0.0,
+      "vignette": 0.4,
+      "vignetteK": null
+    },
+    {
+      "appLensId": "cevron28",
+      "lensfunEntry": "Canon FDn 28mm f/2.8",
+      "used": [
+        "distorsiyon"
+      ],
+      "note": "Lensfun kaydı FDn (yeni tip) 28mm f/2.8.",
+      "distortion": 0.0098,
+      "lateralCA": 0.12,
+      "vignette": 0.3,
+      "vignetteK": null
+    },
+    {
+      "appLensId": "cevron50",
+      "lensfunEntry": "Canon FD 50mm f/1.4 S.S.C.",
+      "used": [
+        "distorsiyon",
+        "yanal renk sapması",
+        "vinyet (f/1.4 açıklığında köşe aydınlığı %17)"
+      ],
+      "note": "",
+      "distortion": 0.0084,
+      "lateralCA": 0.007,
+      "vignette": 0.829,
+      "vignetteK": [
+        -1.6342,
+        1.3519,
+        -0.5462
+      ]
+    },
+    {
+      "appLensId": "arvex20",
+      "lensfunEntry": "Carl Zeiss Jena Flektogon 20mm f/4",
+      "used": [
+        "distorsiyon",
+        "yanal renk sapması"
+      ],
+      "note": "",
+      "distortion": 0.0107,
+      "lateralCA": 0.012,
+      "vignette": 0.35,
+      "vignetteK": null
+    },
+    {
+      "appLensId": "arvex35",
+      "lensfunEntry": "Carl Zeiss Jena Flektogon 35mm f/2.4",
+      "used": [
+        "distorsiyon",
+        "yanal renk sapması"
+      ],
+      "note": "",
+      "distortion": 0.0089,
+      "lateralCA": 0.02,
+      "vignette": 0.3,
+      "vignetteK": null
+    },
+    {
+      "appLensId": "veydar85",
+      "lensfunEntry": "Helios-40 85mm f/1.5",
+      "used": [
+        "distorsiyon",
+        "yanal renk sapması",
+        "vinyet (f/1.5 açıklığında köşe aydınlığı %31)"
+      ],
+      "note": "",
+      "distortion": 0.001,
+      "lateralCA": 0.004,
+      "vignette": 0.689,
+      "vignetteK": [
+        -1.3463,
+        1.1093,
+        -0.4522
+      ]
+    },
+    {
+      "appLensId": "veydar44",
+      "lensfunEntry": "Helios-44 58mm 1:2",
+      "used": [
+        "distorsiyon",
+        "yanal renk sapması",
+        "vinyet (f/2 açıklığında köşe aydınlığı %32)"
+      ],
+      "note": "",
+      "distortion": -0.0037,
+      "lateralCA": 0.03,
+      "vignette": 0.685,
+      "vignetteK": [
+        -1.4614,
+        1.3711,
+        -0.5946
+      ]
+    },
+    {
+      "appLensId": "keldar61",
+      "lensfunEntry": "Industar-61 L/Z MC 50mm f/2.8",
+      "used": [
+        "distorsiyon",
+        "yanal renk sapması",
+        "vinyet (f/2.8 açıklığında köşe aydınlığı %40)"
+      ],
+      "note": "Lensfun kaydı çok kaplamalı (MC) sürüm.",
+      "distortion": 0.0162,
+      "lateralCA": 0.009,
+      "vignette": 0.597,
+      "vignetteK": [
+        -1.0336,
+        0.5988,
+        -0.1623
+      ]
+    },
+    {
+      "appLensId": "kervon37",
+      "lensfunEntry": "MIR-1B 37mm f/2.8",
+      "used": [
+        "distorsiyon",
+        "yanal renk sapması",
+        "vinyet (f/2.8 açıklığında köşe aydınlığı %56)"
+      ],
+      "note": "",
+      "distortion": 0.0051,
+      "lateralCA": 0.015,
+      "vignette": 0.443,
+      "vignetteK": [
+        -0.8874,
+        0.7393,
+        -0.2944
+      ]
+    },
+    {
+      "appLensId": "norvex24",
+      "lensfunEntry": "Nikon AI-S Nikkor 24mm f/2.8",
+      "used": [
+        "distorsiyon",
+        "yanal renk sapması",
+        "vinyet (f/2.8 açıklığında köşe aydınlığı %24)"
+      ],
+      "note": "",
+      "distortion": 0.0116,
+      "lateralCA": 0.022,
+      "vignette": 0.756,
+      "vignetteK": [
+        -1.5922,
+        1.4411,
+        -0.6052
+      ]
+    },
+    {
+      "appLensId": "norvex50",
+      "lensfunEntry": "Nikon AI-S Nikkor 50mm f/1.4",
+      "used": [
+        "distorsiyon",
+        "yanal renk sapması",
+        "vinyet (f/1.4 açıklığında köşe aydınlığı %18)"
+      ],
+      "note": "",
+      "distortion": 0.0105,
+      "lateralCA": 0.011,
+      "vignette": 0.819,
+      "vignetteK": [
+        -1.749,
+        1.6264,
+        -0.6967
+      ]
+    },
+    {
+      "appLensId": "arvex50",
+      "lensfunEntry": "Carl Zeiss Jena Pancolar 50mm f/1.8",
+      "used": [
+        "distorsiyon",
+        "yanal renk sapması"
+      ],
+      "note": "",
+      "distortion": 0.0079,
+      "lateralCA": 0.01,
+      "vignette": 0.3,
+      "vignetteK": null
+    },
+    {
+      "appLensId": "pentor29",
+      "lensfunEntry": "Pentacon electric 2.8/29mm",
+      "used": [
+        "distorsiyon",
+        "yanal renk sapması"
+      ],
+      "note": "Lensfun kaydı \"Pentacon electric 2.8/29mm\"; diyafram ve kaplama sürümü farklı olabilir.",
+      "distortion": 0.019,
+      "lateralCA": 0.008,
+      "vignette": 0.34,
+      "vignetteK": null
+    },
+    {
+      "appLensId": "pentor50",
+      "lensfunEntry": "Pentacon 50mm f/1.8",
+      "used": [
+        "distorsiyon",
+        "yanal renk sapması"
+      ],
+      "note": "",
+      "distortion": 0.0136,
+      "lateralCA": 0.011,
+      "vignette": 0.32,
+      "vignetteK": null
+    },
+    {
+      "appLensId": "valtor50",
+      "lensfunEntry": "Carl Zeiss Planar T* 1.4/50 ZF.2",
+      "used": [
+        "distorsiyon",
+        "yanal renk sapması"
+      ],
+      "note": "Lensfun kaydı modern ZF.2 Planar 50mm f/1.4; eski Contax/Zeiss Planar ile aynı olmayabilir.",
+      "distortion": 0.0097,
+      "lateralCA": 0.017,
+      "vignette": 0.35,
+      "vignetteK": null
+    },
+    {
+      "appLensId": "solvitar50",
+      "lensfunEntry": "Super-Takumar 50mm f/1.4",
+      "used": [
+        "distorsiyon",
+        "yanal renk sapması"
+      ],
+      "note": "",
+      "distortion": 0.0111,
+      "lateralCA": 0.033,
+      "vignette": 0.4,
+      "vignetteK": null
+    },
+    {
+      "appLensId": "solvitar55",
+      "lensfunEntry": "Super-Takumar 55mm f/1.8",
+      "used": [
+        "distorsiyon",
+        "yanal renk sapması",
+        "vinyet (f/1.8 açıklığında köşe aydınlığı %64)"
+      ],
+      "note": "Lensfun'de SMC değil Super-Takumar 55mm f/1.8 kaydı var; en yakın kayıt kullanıldı.",
+      "distortion": 0.0002,
+      "lateralCA": 0.0,
+      "vignette": 0.357,
+      "vignetteK": [
+        -0.6803,
+        0.525,
+        -0.202
+      ]
+    },
+    {
+      "appLensId": "veyron16",
+      "lensfunEntry": "Zenitar MC 16mm f/2.8",
+      "used": [
+        "yanal renk sapması"
+      ],
+      "note": "Yalnızca yanal renk sapması alındı: balıkgözü izdüşümü için Lensfun kaydı ayrı bir model kullanıyor, bu uygulamadaki basit distorsiyon modeline çevrilemedi; distorsiyon ve vinyet gözle ayarlı kaldı.",
+      "distortion": 0.12,
+      "lateralCA": 0.084,
+      "vignette": 0.5,
+      "vignetteK": null
+    },
+    {
+      "appLensId": "zervan50",
+      "lensfunEntry": "Zuiko Auto-S 50mm f/1.8",
+      "used": [
+        "distorsiyon",
+        "yanal renk sapması",
+        "vinyet (f/1.8 açıklığında köşe aydınlığı %57)"
+      ],
+      "note": "",
+      "distortion": 0.0026,
+      "lateralCA": 0.002,
+      "vignette": 0.426,
+      "vignetteK": [
+        -0.8671,
+        0.7934,
+        -0.3523
+      ]
+    }
+  ]
+}
