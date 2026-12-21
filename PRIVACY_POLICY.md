@@ -1,6 +1,6 @@
 # depthofRAW Camera — Gizlilik Politikası / Privacy Policy
 
-Yürürlük tarihi / Effective: 2026-12-19 · Geliştirici / Developer: Lefsos · İletişim / Contact: kkeskin618@gmail.com
+Yürürlük tarihi / Effective: 2026-12-19 · Geliştirici / Developer: depthofRAW · İletişim / Contact: depthofraw06@gmail.com
 
 ## Türkçe
 
@@ -25,4 +25,4 @@ Yürürlük tarihi / Effective: 2026-12-19 · Geliştirici / Developer: Lefsos �
 - Files are saved in DCIM/depthofRAW on your device; you control deletion.
 - Purchases are processed by Google Play; payment details never reach the app or the developer.
 - No ads, analytics, crash reporting or tracking SDKs. Not directed at children.
-- Contact: kkeskin618@gmail.com
+- Contact: depthofraw06@gmail.com
